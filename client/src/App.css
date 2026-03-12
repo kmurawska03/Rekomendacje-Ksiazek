@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #3a4439;
+}
+
+.container {
+  padding: 2rem;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 10px rgba(255, 255, 255, 0.05);
+}
+
+.table2 {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+.table2 th,
+.table2 td {
+  width: 25%;
+  padding: 8px;
+}
+
+
+.table thead {
+  background-color: #1f1f1f;
+  color: #99a598;
+}
+
+.table th,
+.table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #333;
+}
+
+.table th {
+  background-color: #1f271d;
+}
+
+
+.table_sort th:not(:last-child) {
+  padding: 12px;
+  text-align: left;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.3s;
+}
+
+.table_sort th:not(:last-child):hover {
+  background-color: #4b5e46;
+}
+
+.table_sort th:not(:last-child) .sort-arrow {
+  margin-left: 10px;
+  font-size: 1em;
+}
+
+
+
+.table tbody tr:hover {
+  background-color: #333;
+}
+
+.table td {
+  color: #e0e0e0;
+}
+
+.last_col {
+  text-align: center;
+  width: 100px;
+}
+
+
+.custom-checkbox input[type="checkbox"] {
+  display: none;
+}
+
+.custom-checkbox span {
+  width: 20px;
+  height: 20px;
+  left: 35%;
+  display: inline-block;
+  border: 2px solid #fff;
+  border-radius: 4px;
+  background-color: #222;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.custom-checkbox input[type="checkbox"]:checked + span::after {
+  content: "";
+  position: absolute;
+  top: 8%;
+  left: 30%;
+  width: 5px;
+  height: 10px;
+  border: solid rgb(87, 170, 87);
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+}
+
+.tables-container {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.tables-container > div {
+  flex: 1;
+  min-width: 300px;
+}
+
